@@ -52,4 +52,4 @@ jobs:
             jobo-ink-deploy@119.28.238.248 sha256sum /srv/sites/jobo-ink/index.html | cut -d' ' -f1)"
           test "$expected" = "$actual"
           curl --fail --silent --show-error --retry 5 --retry-delay 2 \
-            --resolve jobo.ink:443:119.28.238.248 https://jobo.ink/ | grep -q 'JOBO 周博'
+            https://jobo.ink/ | grep -q 'JOBO 周博'
