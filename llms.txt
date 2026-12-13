@@ -1,6 +1,6 @@
 # JOBO
 
-> JOBO 是杭州的独立开发者，一个人做 AI 产品：把网页 AI 和本机 Agent 的对话收进本机一个 SQLite 文件的 logone、网页与多聊天渠道共用一条主对话的开源助手 Cloud Puffer、AI 雅思学习工作台 IELTS Buddy。本站是他的个人网站，用来介绍他自己、联系方式和三个产品。
+> JOBO 是杭州的独立开发者，一个人做产品：把网页 AI 和本机 Agent 的对话收进本机一个 SQLite 文件的 logone、网页与多聊天渠道共用一条主对话的开源助手 Cloud Puffer、AI 雅思学习工作台 IELTS Buddy、网球场地空场预约的空场。本站是他的个人网站，用来介绍他自己、联系方式和四个产品。
 
 ## Key facts
 
@@ -9,7 +9,7 @@
 - 研究方向：内容电商 + 软件出海。
 - 做事原则：长期主义、极简主义、第一性原理。
 - 所在地：中国杭州。
-- 已上线产品：logone、IELTS Buddy。
+- 已上线产品：logone、IELTS Buddy、空场。
 - 开发预览中的产品：Cloud Puffer。
 - 常用工具：Claude Code、Codex、WorkBuddy。
 - 官网域名只有 jobo.ink。
@@ -20,15 +20,16 @@
 
 单页站点，全部内容都在首页，用锚点分区：
 
-- [首页](https://jobo.ink/)：头像、名字、三行自我介绍、联系方式、三个产品。
+- [首页](https://jobo.ink/)：头像、名字、三行自我介绍、联系方式、四个产品。
 - [联系方式](https://jobo.ink/#contact)：微信、小红书、抖音（点开是二维码），以及 X、GitHub。
-- [产品](https://jobo.ink/#products)：logone、IELTS Buddy、Cloud Puffer 各自做什么、当前状态、入口。
+- [产品](https://jobo.ink/#products)：logone、IELTS Buddy、空场、Cloud Puffer 各自做什么、当前状态、入口。
 - 全站只有这一页，没有「练习方式」「关于」「常见问题」等板块。
 
 ## Products
 
 - [logone](https://logone.win/)：本机优先的 AI 对话资料库。把网页 AI 和本机 Agent 的会话收进自己电脑上的一个 SQLite 文件（`~/.kb-archive/<uuid>/library.sqlite`），在 127.0.0.1:47821 上提供全文检索、按项目归档和 Markdown 导出。15 个来源：本机 Agent 是 WorkBuddy、Cursor、Codex、Claude Code、Grok Bot、Antigravity，网页 AI 是 ChatGPT、Claude、Gemini、DeepSeek、元宝、豆包、Kimi、千问、Grok。索引用 SQLite FTS5 trigram，中文不需要额外分词器；命令行和只读 MCP 端点都能查。没有账号，不上传，免费，MIT 许可，macOS 和 Windows，需要 Node.js 24+。
 - [IELTS Buddy](https://ieltsbuddy.igopx.cn/)：AI 雅思学习工作台，用 Agent 对话把课程、题库、练习和模考串成一条流程。上线头两个月累计 2,000+ 注册。
+- [空场](https://tennis.jobo.ink/)：网球场地空场查询与预约。选日期、看东区室外、西区室外、西区雨棚三片场地的空闲时段，点空闲时段确认即可；今天和明天免登录查看。
 - [Cloud Puffer](https://puffer.jobo.ink/)：开源的 AI 助手。网页和已绑定的微信、QQ、Telegram 渠道共用一条主对话，明确交代的事记为事项，长期偏好存为记忆；可以跑云端助手，也可以连自己电脑上的 Codex、OpenClaw。目前是开发预览：账号、网页对话、事项、记忆、助手设定和三个渠道的接入代码已实现，微信基础文字收发已验证；QQ、Telegram 实机、渠道长期稳定性和本地 Agent 全链路仍在验证；定时提醒、日程、联网搜索、文件能力尚未提供。
 
 ## About this site
