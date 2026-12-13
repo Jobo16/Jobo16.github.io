@@ -21,8 +21,17 @@ jobs:
       - name: Prepare static site
         run: |
           mkdir _site
-          cp index.html favicon.svg robots.txt sitemap.xml *-qr.jpg _site/
-          grep -q 'JOBO 周博' _site/index.html
+          cp index.html robots.txt sitemap.xml llms.txt site.webmanifest _site/
+          cp favicon-16.png favicon-32.png apple-touch-icon.png icon-192.png icon-512.png og-image.png _site/
+          cp avatar-128.webp wechat-qr.webp xiaohongshu-qr.webp douyin-qr.webp _site/
+          grep -q '<title>JOBO' _site/index.html
+          if grep -q '周博' _site/index.html; then
+            echo 'The page should only use the name JOBO' >&2
+            exit 1
+          fi
+          test -s _site/llms.txt
+          test -s _site/avatar-128.webp
+          test -s _site/og-image.png
           if grep -Eq 'yourusername|your@email|Your Name|ICP备|公网安备' _site/index.html; then
             echo 'Unexpected placeholder or removed footer text in index.html' >&2
             exit 1
@@ -52,4 +61,4 @@ jobs:
             jobo-ink-deploy@119.28.238.248 sha256sum /srv/sites/jobo-ink/index.html | cut -d' ' -f1)"
           test "$expected" = "$actual"
           curl --fail --silent --show-error --retry 5 --retry-delay 2 \
-            https://jobo.ink/ | grep -q 'JOBO 周博'
+            https://jobo.ink/ | grep -q '<title>JOBO'
