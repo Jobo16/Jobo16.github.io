@@ -1,6 +1,6 @@
 # JOBO 个人主页
 
-部署在 [jobo.ink](https://jobo.ink) 的单页个人站，只有三块：头像 + 名字 + 三行自我介绍、联系方式、四个产品（logone、IELTS Buddy、空场、Cloud Puffer）。页面是一个 `index.html`，CSS 和 JS 内联，没有依赖、没有构建步骤。对外只用 JOBO 这个名字。
+部署在 [jobo.ink](https://jobo.ink) 的单页个人站，只有三块：头像 + 名字 + 三行自我介绍、联系方式、四个产品（logone、IELTS Buddy、zjut-tennis-booking、Cloud Puffer）。页面是一个 `index.html`，CSS 和 JS 内联，没有依赖、没有构建步骤。对外只用 JOBO 这个名字。
 
 视觉是一套黑白灰规范：只用黑、白、灰，主按钮接近黑色，靠留白和字号层次区分内容，不加载网络字体，浅色深色都可读。唯一带颜色的是头像照片。
 
