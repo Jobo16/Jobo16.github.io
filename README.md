@@ -50,6 +50,6 @@ python3 -m http.server 8000
 
 ## 发布
 
-推送到 `main` 后，GitHub Actions 把静态文件同步到首尔服务器 `/srv/sites/jobo-ink`。`jobo.ink` 和 `www.jobo.ink` 通过 Cloudflare Tunnel 访问服务器上的 Caddy。工作流使用仓库密钥 `JOBO_INK_DEPLOY_KEY` 和专用的 `jobo-ink-deploy` SSH 用户。
+推送到 `main` 后，GitHub Actions 把静态文件同步到首尔服务器 `/srv/sites/jobo-ink`。`jobo.ink` 和 `www.jobo.ink` 使用灰云 A 记录指向 `119.28.238.248`，由 Caddy 直接提供 HTTPS。工作流使用仓库密钥 `JOBO_INK_DEPLOY_KEY` 和专用的 `jobo-ink-deploy` SSH 用户。
 
 工作流只上传网页文件，不发布仓库文档或 CI 配置。新增静态资源时，记得把它加进 `deploy.yml` 的 `cp` 列表，否则线上会 404。`workflow_dispatch` 可手动重发当前 `main`。
