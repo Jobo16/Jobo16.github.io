@@ -106,3 +106,14 @@ jobs:
           since-unit: day
           limit: 100
           failure-strategy: ignore
+
+      - name: Submit sitemap URLs to Baidu
+        env:
+          BAIDU_PUSH_TOKEN: ${{ secrets.BAIDU_PUSH_TOKEN }}
+        run: |
+          test -n "$BAIDU_PUSH_TOKEN"
+          mapfile -t urls < <(sed -n 's:.*<loc>\(.*\)</loc>.*:\1:p' sitemap.xml)
+          test "${#urls[@]}" -gt 0
+          printf '%s\n' "${urls[@]}" | curl --fail --show-error --silent \
+            -H 'Content-Type: text/plain' --data-binary @- \
+            "http://data.zz.baidu.com/urls?site=https://jobo.ink&token=${BAIDU_PUSH_TOKEN}"

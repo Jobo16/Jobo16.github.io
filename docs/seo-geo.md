@@ -63,3 +63,5 @@ Google 的立场是：面向 AI Overviews 和 AI Mode 的优化，本质上仍�
 发布后用线上地址核对页面、截图和 sitemap。Search Console 的收录结果以站长账号里的检查为准。
 
 必应侧在 `main` 部署成功后，GitHub Actions 会读取线上 `sitemap.xml`，把近期 `lastmod` 的 URL 提交到 IndexNow。密钥放在仓库 Secret `INDEXNOW_KEY`，对应验证文件部署在站点根目录的 `{key}.txt`。
+
+百度侧在站点验证通过后，同一部署流程会把 `sitemap.xml` 里的全部 URL POST 到 `data.zz.baidu.com/urls`（普通收录接口）。推送令牌放在仓库 Secret `BAIDU_PUSH_TOKEN`，`site` 参数为 `https://jobo.ink`。根目录保留 `baidu_verify_*.html` 或首页 meta，以满足平台定期复核。每日推送配额以接口返回的 `remain` 为准。
