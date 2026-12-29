@@ -1,6 +1,6 @@
 # JOBO 个人主页
 
-部署在 [jobo.ink](https://jobo.ink) 的个人站。视觉保持黑白灰、窄栏和留白。信息分成几个稳定页面：首页、关于、项目。对外只用 JOBO 这个名字。
+部署在 [jobo.ink](https://jobo.ink) 的个人站。视觉保持黑白灰、窄栏和留白。信息分成几个稳定页面：首页、关于、项目、文章。对外只用 JOBO 这个名字。
 
 ## 本地预览
 
@@ -20,8 +20,12 @@ python3 -m http.server 8000
 | `/about/` | 关于 JOBO |
 | `/projects/` | 项目列表 |
 | `/projects/<slug>/` | 单个项目说明，并链到 GitHub 或产品站 |
+| `/writing/` | 文章列表 |
+| `/writing/<slug>/` | 单篇思考或实践记录 |
 
 共享样式在 `site.css`，主题、语言和二维码脚本在 `site.js`。正文直接写在 HTML 里。
+
+设计、页面写法和搜索约定见 [docs/](docs/README.md)。这些文档留在仓库里，不发布到 jobo.ink。
 
 ## 搜索与 AI 收录
 

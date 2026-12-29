@@ -24,12 +24,26 @@ jobs:
           cp index.html robots.txt sitemap.xml llms.txt site.webmanifest site.css site.js _site/
           cp favicon-16.png favicon-32.png apple-touch-icon.png icon-192.png icon-512.png og-image.png _site/
           cp avatar-128.webp wechat-qr.webp xiaohongshu-qr.webp douyin-qr.webp _site/
-          cp -R about projects _site/
+          cp -R about projects writing _site/
           grep -q '<title>JOBO' _site/index.html
           test -f _site/about/index.html
           test -f _site/projects/bilibili-unfollow/index.html
           test -f _site/projects/zjut-tennis-booking/index.html
           test -s _site/projects/zjut-tennis-booking/courts.webp
+          test -f _site/projects/lingo-vlog/index.html
+          test -s _site/projects/lingo-vlog/library.webp
+          test -s _site/projects/lingo-vlog/play.webp
+          test -s _site/projects/lingo-vlog/word-card.webp
+          test -f _site/projects/logone/index.html
+          test -s _site/projects/logone/library.webp
+          test -s _site/projects/logone/search.webp
+          test -s _site/projects/logone/pipeline.webp
+          test -f _site/writing/index.html
+          test -f _site/writing/netdisk-referral/index.html
+          test -s _site/writing/netdisk-referral/prices.webp
+          test -s _site/writing/netdisk-referral/approved.webp
+          test -s _site/writing/netdisk-referral/comment-xigai.webp
+          test -s _site/writing/netdisk-referral/comment-mayuan.webp
           if grep -R -q '周博' _site --include='*.html'; then
             echo 'The page should only use the name JOBO' >&2
             exit 1

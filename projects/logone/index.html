@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-title-zh="logone｜JOBO" data-title-en="logone | JOBO">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>logone｜JOBO</title>
+<meta content="JOBO 做的 logone。本机优先的 AI 对话资料库。把网页 AI 和本机 Agent 的会话收进自己电脑上的 SQLite，用来检索、阅读和导出。没有账号，也不上传。" name="description"/>
+<meta content="logone｜JOBO" property="og:title"/>
+<meta content="JOBO 做的 logone。本机优先的 AI 对话资料库。把网页 AI 和本机 Agent 的会话收进自己电脑上的 SQLite，用来检索、阅读和导出。没有账号，也不上传。" property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="JOBO" property="og:site_name"/>
+<meta content="zh_CN" property="og:locale"/>
+<meta content="https://jobo.ink/projects/logone/" property="og:url"/>
+<meta content="https://jobo.ink/og-image.png?v=20261220" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="logone｜JOBO" name="twitter:title"/>
+<meta content="JOBO 做的 logone。本机优先的 AI 对话资料库。把网页 AI 和本机 Agent 的会话收进自己电脑上的 SQLite，用来检索、阅读和导出。没有账号，也不上传。" name="twitter:description"/>
+<meta content="https://jobo.ink/og-image.png?v=20261220" name="twitter:image"/>
+<meta content="JOBO" name="author"/>
+<link href="https://jobo.ink/projects/logone/" rel="canonical"/>
+<link href="/favicon-32.png?v=20261220" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/favicon-16.png?v=20261220" rel="icon" sizes="16x16" type="image/png"/>
+<link href="/apple-touch-icon.png?v=20261220" rel="apple-touch-icon" sizes="180x180"/>
+<link href="/site.webmanifest" rel="manifest"/>
+<link href="/site.css?v=20261229l" rel="stylesheet"/>
+<meta content="light dark" name="color-scheme"/>
+<meta content="index,follow,max-image-preview:large" name="robots"/>
+<meta content="#ffffff" media="(prefers-color-scheme: light)" name="theme-color"/>
+<meta content="#0a0a0a" media="(prefers-color-scheme: dark)" name="theme-color"/>
+<script>
+(function(){try{var s=localStorage.getItem('jobo-theme');var d=s?s==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;if(d)document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://jobo.ink/projects/logone/#webpage",
+      "url": "https://jobo.ink/projects/logone/",
+      "name": "logone｜JOBO",
+      "description": "JOBO 做的 logone。本机优先的 AI 对话资料库。把网页 AI 和本机 Agent 的会话收进自己电脑上的 SQLite，用来检索、阅读和导出。",
+      "isPartOf": { "@id": "https://jobo.ink/#website" },
+      "about": { "@id": "https://jobo.ink/projects/logone/#software" },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://jobo.ink/projects/logone/library.webp",
+        "width": 1600,
+        "height": 1000
+      },
+      "inLanguage": "zh-CN",
+      "dateModified": "2026-12-29"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://jobo.ink/projects/logone/#software",
+      "name": "logone",
+      "url": "https://logone.win/",
+      "image": "https://jobo.ink/projects/logone/library.webp",
+      "description": "本机优先的 AI 对话资料库。把网页 AI 和本机 Agent 的会话收进自己电脑上的 SQLite，用来检索、阅读和导出。",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "macOS, Windows",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CNY" },
+      "author": { "@id": "https://jobo.ink/#person" },
+      "codeRepository": "https://github.com/Jobo16/logone",
+      "installUrl": "https://logone.win/download.html",
+      "license": "https://opensource.org/licenses/MIT"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://jobo.ink/#person",
+      "name": "JOBO",
+      "url": "https://jobo.ink/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="controls">
+  <button aria-label="切换深浅色" id="theme-toggle" type="button">
+    <svg class="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+    <svg class="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M6.3 17.7l-1.4 1.4M19.1 4.9l-1.4 1.4"/></svg>
+  </button>
+  <button aria-label="切换语言" id="lang-toggle" type="button">EN</button>
+</div>
+<main class="wrap">
+  <nav class="nav" aria-label="站点">
+    <a href="/" data-en="Home" data-zh="首页">首页</a>
+    <a href="/about/" data-en="About" data-zh="关于">关于</a>
+    <a href="/projects/" aria-current="page" data-en="Projects" data-zh="项目">项目</a>
+    <a href="/writing/" data-en="Writing" data-zh="文章">文章</a>
+  </nav>
+  <p class="meta"><a href="/projects/" data-en="Projects" data-zh="项目">项目</a> · JOBO</p>
+  <h1 class="page-title">logone</h1>
+  <p class="define" data-en="logone is a local-first AI conversation library by JOBO. It collects chats from web assistants and local coding agents into a SQLite file on your own computer, then lets you search, read, and export them. There is no account, and nothing is uploaded. The site is https://logone.win/." data-zh="这是 JOBO 做的 logone，一个本机优先的 AI 对话资料库。它把网页 AI 和本机 Agent 的会话收进你自己电脑上的一个 SQLite 文件，用来检索、阅读和导出。没有账号，也不上传。地址是 https://logone.win/。">这是 JOBO 做的 logone，一个本机优先的 AI 对话资料库。它把网页 AI 和本机 Agent 的会话收进你自己电脑上的一个 SQLite 文件，用来检索、阅读和导出。没有账号，也不上传。地址是 https://logone.win/。</p>
+
+  <div class="prose">
+    <h2 data-en="How people keep AI chats today" data-zh="现在大家怎么保存 AI 对话">现在大家怎么保存 AI 对话</h2>
+    <p data-en="A common path is to leave the chat inside each product's own history, or to download an official export as a zip. ChatGPT, DeepSeek, and other web assistants each have their own history. Cursor, Codex, and other local agents keep files in different folders. Later, finding an earlier discussion usually means opening those places one by one." data-zh="常见做法是把对话留在各个产品自己的历史里，或者用官方导出拿到一个压缩包。ChatGPT、DeepSeek 这类网页助手，和 Cursor、Codex 这类本机 Agent，各有各的入口和文件。过一段时间要找回当时那段讨论，只能挨个打开。">常见做法是把对话留在各个产品自己的历史里，或者用官方导出拿到一个压缩包。ChatGPT、DeepSeek 这类网页助手，和 Cursor、Codex 这类本机 Agent，各有各的入口和文件。过一段时间要找回当时那段讨论，只能挨个打开。</p>
+
+    <h2 data-en="The problem" data-zh="问题是什么">问题是什么</h2>
+    <p data-en="The same piece of work can start as a question on a website, continue in an editor, and finish in a terminal agent. An official export is a one-time backup. It cannot search across sources, and it does not include local agent logs. Each product uses a different format, and the file paths are easy to lose." data-zh="同一次事情，提问可能发生在网页里，实现发生在编辑器里，复盘发生在终端里。官方导出解决的是备份一次。它不能跨来源搜索，也不能把本机 Agent 的日志放进同一份名单。各家格式不同，文件路径也不统一。">同一次事情，提问可能发生在网页里，实现发生在编辑器里，复盘发生在终端里。官方导出解决的是备份一次。它不能跨来源搜索，也不能把本机 Agent 的日志放进同一份名单。各家格式不同，文件路径也不统一。</p>
+
+    <h2 data-en="What this tool does" data-zh="这个工具做了什么">这个工具做了什么</h2>
+    <p data-en="logone puts those conversations into one local library. Local agent logs are scanned read-only, and the original files stay unchanged. Web chats are read on the page by a browser extension, then sent to the local service. You can browse by source, search the full text, read the original thread, and export Markdown. The archive command line and local MCP endpoints can read the same library. Data stays in a SQLite file under ~/.kb-archive/. The service listens only on 127.0.0.1:47821." data-zh="logone 把这些会话收进同一个本机库。本机 Agent 的日志只读扫描，不改原文件。网页对话由浏览器扩展在本机页面里读取，再交给本机服务。你可以按来源浏览、全文检索、阅读原文，并导出 Markdown。命令行 archive 和本机 MCP 也能读这份库。数据在 ~/.kb-archive/ 下的 SQLite 文件里。服务只监听 127.0.0.1:47821。">logone 把这些会话收进同一个本机库。本机 Agent 的日志只读扫描，不改原文件。网页对话由浏览器扩展在本机页面里读取，再交给本机服务。你可以按来源浏览、全文检索、阅读原文，并导出 Markdown。命令行 archive 和本机 MCP 也能读这份库。数据在 ~/.kb-archive/ 下的 SQLite 文件里。服务只监听 127.0.0.1:47821。</p>
+    <p data-en="Fifteen sources are supported today. Local agents are WorkBuddy, Cursor, Codex, Claude Code, Grok Bot, and Antigravity. Web assistants are ChatGPT, Claude, Gemini, DeepSeek, Yuanbao, Doubao, Kimi, Qwen, and Grok." data-zh="目前支持 15 个来源。本机 Agent 包括 WorkBuddy、Cursor、Codex、Claude Code、Grok Bot 和 Antigravity。网页 AI 包括 ChatGPT、Claude、Gemini、DeepSeek、元宝、豆包、Kimi、千问和 Grok。">目前支持 15 个来源。本机 Agent 包括 WorkBuddy、Cursor、Codex、Claude Code、Grok Bot 和 Antigravity。网页 AI 包括 ChatGPT、Claude、Gemini、DeepSeek、元宝、豆包、Kimi、千问和 Grok。</p>
+    <figure>
+      <img src="/projects/logone/library.webp" width="1600" height="1000" alt="logone 资料库，左侧按来源分组，中间是会话列表，右侧是原文" data-alt-zh="logone 资料库，左侧按来源分组，中间是会话列表，右侧是原文" data-alt-en="logone library with sources on the left, a conversation list in the middle, and the original thread on the right"/>
+      <figcaption data-en="Open the library, pick a source, and read the original thread." data-zh="打开资料库，按来源挑选，再阅读原文。">打开资料库，按来源挑选，再阅读原文。</figcaption>
+    </figure>
+    <figure>
+      <img src="/projects/logone/search.webp" width="1600" height="1000" alt="在资料库里搜索 trigram，命中一条 Codex 会话" data-alt-zh="在资料库里搜索 trigram，命中一条 Codex 会话" data-alt-en="Searching the library for trigram and finding one Codex conversation" loading="lazy"/>
+      <figcaption data-en="Search titles, text, and code across sources." data-zh="标题、正文和代码都可以跨来源搜索。">标题、正文和代码都可以跨来源搜索。</figcaption>
+    </figure>
+    <figure>
+      <img src="/projects/logone/pipeline.webp" width="1600" height="1000" alt="数据管道页，可打开本机来源并同步浏览器扩展采集的网页对话" data-alt-zh="数据管道页，可打开本机来源并同步浏览器扩展采集的网页对话" data-alt-en="Data pipeline page for enabling local sources and syncing web chats from the browser extension" loading="lazy"/>
+      <figcaption data-en="The data pipeline is where local sources and the browser extension come in." data-zh="本机来源和浏览器扩展，都从数据管道进来。">本机来源和浏览器扩展，都从数据管道进来。</figcaption>
+    </figure>
+
+    <h2 data-en="How to use it" data-zh="怎么用">怎么用</h2>
+    <ol>
+      <li data-en="Open https://logone.win/ and start it on your computer from the download page. Node.js 24 or newer is required. macOS can use the desktop shell or a browser. Windows uses start-logone.cmd." data-zh="打开 https://logone.win/，按下载页在本机启动。需要 Node.js 24 或更新版本。macOS 可用桌面壳或浏览器，Windows 用 start-logone.cmd。">打开 https://logone.win/，按下载页在本机启动。需要 Node.js 24 或更新版本。macOS 可用桌面壳或浏览器，Windows 用 start-logone.cmd。</li>
+      <li data-en="Open http://127.0.0.1:47821. In Data Pipeline, turn on the local sources, choose the folders, and sync." data-zh="打开 http://127.0.0.1:47821。在数据管道里打开本机来源，选好目录后同步。">打开 http://127.0.0.1:47821。在数据管道里打开本机来源，选好目录后同步。</li>
+      <li data-en="For web assistants, load the browser extension first. Save the chat on the page, then sync it back in the workbench." data-zh="网页 AI 需要先加载浏览器扩展。在对话页保存后，再回工作台同步。">网页 AI 需要先加载浏览器扩展。在对话页保存后，再回工作台同步。</li>
+      <li data-en="Search for an older conversation. Export Markdown when you need a file. If you plan to keep using it, make a backup first." data-zh="用搜索找旧对话。需要文件时导出 Markdown。打算长期使用时，先做一次备份。">用搜索找旧对话。需要文件时导出 Markdown。打算长期使用时，先做一次备份。</li>
+    </ol>
+
+    <h2 data-en="Possible problems" data-zh="可能遇到的问题">可能遇到的问题</h2>
+    <ul>
+      <li data-en="If you use one AI and never look back, you do not need this. Shared libraries for several people are also out of scope. There is no account system and no collaboration permission." data-zh="如果你只用一个 AI，也从不回看历史，就不需要它。需要多人共享同一批对话的也不合适。这里没有账号，也没有协作权限。">如果你只用一个 AI，也从不回看历史，就不需要它。需要多人共享同一批对话的也不合适。这里没有账号，也没有协作权限。</li>
+      <li data-en="There is no cloud sync. Moving to another computer means taking the library folder with you." data-zh="没有云端同步。换电脑时要自己带走资料库目录。">没有云端同步。换电脑时要自己带走资料库目录。</li>
+      <li data-en="The Mac installer is unsigned. The first launch needs a manual allow in System Settings. Source install is the simpler path if you would rather skip that." data-zh="Mac 安装包没有签名。首次打开需要在系统设置里手动放行。嫌麻烦就用源码启动。">Mac 安装包没有签名。首次打开需要在系统设置里手动放行。嫌麻烦就用源码启动。</li>
+      <li data-en="The server has not been tested on Linux." data-zh="Linux 上的服务端没有经过测试。">Linux 上的服务端没有经过测试。</li>
+      <li data-en="Collecting web chats needs a browser that can open the site. The extension is only the collector. It does not replace the local workbench." data-zh="采集网页对话时，浏览器需要能打开对应站点。扩展只负责采集，不能代替本机工作台。">采集网页对话时，浏览器需要能打开对应站点。扩展只负责采集，不能代替本机工作台。</li>
+      <li data-en="Full-text search uses trigram. Chinese does not need an extra tokenizer. The index is larger than the original text." data-zh="全文检索用 trigram。中文不用额外分词器，索引体积会大于正文。">全文检索用 trigram。中文不用额外分词器，索引体积会大于正文。</li>
+    </ul>
+  </div>
+  <p class="links">
+    <a href="https://logone.win/" rel="noopener noreferrer" target="_blank" data-en="Open logone" data-zh="打开 logone">打开 logone</a>
+    <a href="https://github.com/Jobo16/logone" rel="noopener noreferrer" target="_blank" data-en="Open GitHub" data-zh="打开 GitHub">打开 GitHub</a>
+  </p>
+  <footer>
+    <span class="year">&copy; 2026 JOBO</span>
+  </footer>
+</main>
+<script src="/site.js?v=20261229b"></script>
+</body>
+</html>
