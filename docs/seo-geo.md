@@ -61,3 +61,5 @@ Google 的立场是：面向 AI Overviews 和 AI Mode 的优化，本质上仍�
 5. 必要时更新 `sitemap.xml` 的 `lastmod`
 
 发布后用线上地址核对页面、截图和 sitemap。Search Console 的收录结果以站长账号里的检查为准。
+
+必应侧在 `main` 部署成功后，GitHub Actions 会读取线上 `sitemap.xml`，把近期 `lastmod` 的 URL 提交到 IndexNow。密钥放在仓库 Secret `INDEXNOW_KEY`，对应验证文件部署在站点根目录的 `{key}.txt`。

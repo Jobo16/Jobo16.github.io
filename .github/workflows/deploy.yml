@@ -19,6 +19,8 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Prepare static site
+        env:
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
         run: |
           mkdir _site
           cp index.html robots.txt sitemap.xml llms.txt site.webmanifest site.css site.js _site/
@@ -55,6 +57,9 @@ jobs:
             echo 'Unexpected placeholder or removed footer text in HTML' >&2
             exit 1
           fi
+          test -n "$INDEXNOW_KEY"
+          printf '%s\n' "$INDEXNOW_KEY" > "_site/${INDEXNOW_KEY}.txt"
+          test -s "_site/${INDEXNOW_KEY}.txt"
 
       - name: Configure SSH
         env:
@@ -83,3 +88,17 @@ jobs:
             https://jobo.ink/ | grep -q '<title>JOBO'
           curl --fail --silent --show-error --retry 5 --retry-delay 2 \
             https://jobo.ink/about/ | grep -q '关于 JOBO'
+          curl --fail --silent --show-error --retry 5 --retry-delay 2 \
+            "https://jobo.ink/${{ secrets.INDEXNOW_KEY }}.txt" | grep -q .
+
+      - name: Submit sitemap URLs to IndexNow
+        uses: bojieyang/indexnow-action@v3
+        with:
+          sitemap-location: https://jobo.ink/sitemap.xml
+          key: ${{ secrets.INDEXNOW_KEY }}
+          key-location: https://jobo.ink/${{ secrets.INDEXNOW_KEY }}.txt
+          endpoint: www.bing.com
+          since: 30
+          since-unit: day
+          limit: 100
+          failure-strategy: ignore
