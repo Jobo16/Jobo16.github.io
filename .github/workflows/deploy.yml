@@ -46,6 +46,17 @@ jobs:
           test -s _site/writing/netdisk-referral/approved.webp
           test -s _site/writing/netdisk-referral/comment-xigai.webp
           test -s _site/writing/netdisk-referral/comment-mayuan.webp
+          test -f _site/writing/personal-site-2027/index.html
+          test -s _site/writing/personal-site-2027/home.webp
+          test -s _site/writing/personal-site-2027/about.webp
+          test -s _site/writing/personal-site-2027/logone.webp
+          test -s _site/writing/personal-site-2027/writing.webp
+          test -s _site/writing/personal-site-2027/google.webp
+          test -s _site/writing/personal-site-2027/google-sitemap.webp
+          test -s _site/writing/personal-site-2027/bing.webp
+          test -s _site/writing/personal-site-2027/indexnow.webp
+          test -s _site/writing/personal-site-2027/baidu.webp
+          test -s _site/writing/personal-site-2027/baidu-submit.webp
           if grep -R -q '周博' _site --include='*.html'; then
             echo 'The page should only use the name JOBO' >&2
             exit 1

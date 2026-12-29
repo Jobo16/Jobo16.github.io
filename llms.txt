@@ -13,6 +13,7 @@
 - 公开项目：浙工大网球场预约工具。打开 https://tennis.jobo.ink/ 可查看今天和明天的空场。工大学生用本人账号预约、付款和取消。
 - 公开项目：Lingo Vlog。免费的英语与日语听力学习站。用真实生活 Vlog、逐句双语字幕和点词查词来练听力。产品地址：https://vlog.jobo.ink/
 - 公开项目：logone。本机优先的 AI 对话资料库。把网页 AI 和本机 Agent 的会话收进自己电脑上的 SQLite，用来检索、阅读和导出。产品地址：https://logone.win/
+- 公开文章：个人站 2027：SEO 和 GEO 的实践。记下 2026-12-29 重做 jobo.ink 的实践。SEO 按三块来做：先写能核对的内容，再向谷歌、必应、百度提交站点。外链当天没有做。收录结果以后台核对为准。
 - 公开文章：网盘拉新经验分享。记下用马原和习概两条 B 站视频申请百度网盘推广、整理讲义并置顶评论的过程。文中也对照了公开说明里的商业闭环。截至 2026-12-29，链路已跑通，收入仍是 0。
 - 官网域名只有 jobo.ink。
 - 社媒渠道：小红书 https://www.xiaohongshu.com/user/profile/68a0aa48000000001a00a72e 、抖音、哔哩哔哩 https://space.bilibili.com/486180345 、X @BJO221238954295、GitHub @Jobo16。
@@ -28,6 +29,7 @@
 - [Lingo Vlog](https://jobo.ink/projects/lingo-vlog/)：免费的英语与日语听力学习站。232 集真实生活 Vlog，来自 24 位 YouTube 博主。逐句双语字幕，可精听、盲听、跟读、听写和复习。产品地址：https://vlog.jobo.ink/
 - [logone](https://jobo.ink/projects/logone/)：本机优先的 AI 对话资料库。15 个来源进同一个本机 SQLite。服务只监听 127.0.0.1:47821。没有账号，也不上传。产品地址：https://logone.win/
 - [文章](https://jobo.ink/writing/)：思考和实践记录。
+- [个人站 2027：SEO 和 GEO 的实践](https://jobo.ink/writing/personal-site-2027/)：记下 2026-12-29 重做 jobo.ink 的实践。SEO 按三块来做：先写能核对的内容，再向谷歌、必应、百度提交站点。外链当天没有做。收录结果以后台核对为准。
 - [网盘拉新经验分享](https://jobo.ink/writing/netdisk-referral/)：用马原和习概两条 B 站视频，申请百度网盘推广，整理讲义并置顶评论。文中也对照了公开说明里的商业闭环。截至 2026-12-29，链路已跑通，收入仍是 0。
 
 ## Contact

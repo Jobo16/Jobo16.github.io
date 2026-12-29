@@ -99,6 +99,9 @@ h1, .page-title {
 .bio p, .lede p { margin: 0; }
 .bio a { text-decoration: underline; text-underline-offset: 3px; }
 .define { margin: 20px 0 0; font-size: var(--text-body); line-height: var(--leading-body); }
+.project-jump { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 14px 0 0; font-size: var(--text-meta); line-height: var(--leading-meta); }
+.project-jump a { text-decoration: underline; text-underline-offset: 3px; color: var(--muted-foreground); transition: color .15s ease; }
+.project-jump a:hover { color: var(--foreground); }
 
 section { margin-top: 48px; }
 h2 {
@@ -111,6 +114,7 @@ h2 {
 }
 .prose { margin-top: 28px; }
 .prose h2 { margin: 48px 0 12px; }
+.prose h3 { margin: 28px 0 10px; font-size: var(--text-body); font-weight: 600; line-height: var(--leading-heading); color: var(--foreground); }
 .prose p, .prose li { font-size: var(--text-body); line-height: var(--leading-body); }
 .prose p { margin: 0 0 16px; }
 .prose ul, .prose ol { margin: 0 0 16px; padding-left: 1.2em; }
@@ -159,9 +163,6 @@ h2 {
 .proj:hover .arrow { color: var(--foreground); transform: translate(1px, -1px); }
 .proj-desc { display: block; margin-top: 4px; font-size: var(--text-meta); color: var(--muted-foreground); line-height: var(--leading-meta); }
 
-.links { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 20px 0 0; font-size: var(--text-body); line-height: var(--leading-body); }
-.links a { text-decoration: underline; text-underline-offset: 3px; }
-
 .facts { margin: 20px 0 0; padding: 0; list-style: none; display: grid; gap: 10px; }
 .facts li { font-size: var(--text-body); line-height: var(--leading-body); color: var(--foreground); }
 .facts strong { margin-right: 0.45em; font-weight: 600; }
@@ -184,6 +185,7 @@ dialog img { display: block; width: auto; height: auto; max-width: 100%; max-hei
   .nav { padding-right: 92px; }
   section { margin-top: 40px; }
   .prose h2 { margin-top: 40px; }
+  .prose h3 { margin-top: 24px; }
   .projects { margin-left: -10px; margin-right: -10px; }
   .proj { padding: 16px 10px; }
 }
