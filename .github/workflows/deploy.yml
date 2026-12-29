@@ -23,7 +23,7 @@ jobs:
           INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
         run: |
           mkdir _site
-          cp index.html robots.txt sitemap.xml llms.txt site.webmanifest site.css site.js _site/
+          cp index.html robots.txt sitemap.xml llms.txt site.webmanifest site.css site.js baidu_verify_codeva-9cSDCu2b2e.html _site/
           cp favicon-16.png favicon-32.png apple-touch-icon.png icon-192.png icon-512.png og-image.png _site/
           cp avatar-128.webp wechat-qr.webp xiaohongshu-qr.webp douyin-qr.webp _site/
           cp -R about projects writing _site/
@@ -51,6 +51,8 @@ jobs:
             exit 1
           fi
           test -s _site/llms.txt
+          test -s _site/baidu_verify_codeva-9cSDCu2b2e.html
+          grep -q '6a50a754b5f3052cd7409ceec79dedc1' _site/baidu_verify_codeva-9cSDCu2b2e.html
           test -s _site/avatar-128.webp
           test -s _site/og-image.png
           if grep -R -Eq 'yourusername|your@email|Your Name|ICP备|公网安备' _site --include='*.html'; then
@@ -90,6 +92,8 @@ jobs:
             https://jobo.ink/about/ | grep -q '关于 JOBO'
           curl --fail --silent --show-error --retry 5 --retry-delay 2 \
             "https://jobo.ink/${{ secrets.INDEXNOW_KEY }}.txt" | grep -q .
+          curl --fail --silent --show-error --retry 5 --retry-delay 2 \
+            https://jobo.ink/baidu_verify_codeva-9cSDCu2b2e.html | grep -q '6a50a754b5f3052cd7409ceec79dedc1'
 
       - name: Submit sitemap URLs to IndexNow
         uses: bojieyang/indexnow-action@v3
