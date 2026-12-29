@@ -21,19 +21,24 @@ jobs:
       - name: Prepare static site
         run: |
           mkdir _site
-          cp index.html robots.txt sitemap.xml llms.txt site.webmanifest _site/
+          cp index.html robots.txt sitemap.xml llms.txt site.webmanifest site.css site.js _site/
           cp favicon-16.png favicon-32.png apple-touch-icon.png icon-192.png icon-512.png og-image.png _site/
           cp avatar-128.webp wechat-qr.webp xiaohongshu-qr.webp douyin-qr.webp _site/
+          cp -R about projects _site/
           grep -q '<title>JOBO' _site/index.html
-          if grep -q '周博' _site/index.html; then
+          test -f _site/about/index.html
+          test -f _site/projects/bilibili-unfollow/index.html
+          test -f _site/projects/zjut-tennis-booking/index.html
+          test -s _site/projects/zjut-tennis-booking/courts.webp
+          if grep -R -q '周博' _site --include='*.html'; then
             echo 'The page should only use the name JOBO' >&2
             exit 1
           fi
           test -s _site/llms.txt
           test -s _site/avatar-128.webp
           test -s _site/og-image.png
-          if grep -Eq 'yourusername|your@email|Your Name|ICP备|公网安备' _site/index.html; then
-            echo 'Unexpected placeholder or removed footer text in index.html' >&2
+          if grep -R -Eq 'yourusername|your@email|Your Name|ICP备|公网安备' _site --include='*.html'; then
+            echo 'Unexpected placeholder or removed footer text in HTML' >&2
             exit 1
           fi
 
@@ -62,3 +67,5 @@ jobs:
           test "$expected" = "$actual"
           curl --fail --silent --show-error --retry 5 --retry-delay 2 \
             https://jobo.ink/ | grep -q '<title>JOBO'
+          curl --fail --silent --show-error --retry 5 --retry-delay 2 \
+            https://jobo.ink/about/ | grep -q '关于 JOBO'

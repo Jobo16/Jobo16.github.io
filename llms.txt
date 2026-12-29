@@ -1,44 +1,37 @@
 # JOBO
 
-> JOBO 是杭州的独立开发者，一个人做产品：把网页 AI 和本机 Agent 的对话收进本机一个 SQLite 文件的 logone、网页与多聊天渠道共用一条主对话的开源助手 Cloud Puffer、AI 雅思学习工作台 IELTS Buddy、浙工大网球预约 zjut-tennis-booking、用真实生活 Vlog 练英语和日语听力的 Lingo Vlog。本站是他的个人网站，用来介绍他自己、联系方式和五个产品。
+> JOBO 是杭州的独立开发者，英语专业大四学生，有一年多的开发和产品经验。他主导开发过 AI 雅思产品 IELTS Buddy，现在主要做效率工具，也在尝试自媒体。本站 jobo.ink 是他的正式个人网站。
 
 ## Key facts
 
 - 正式名称：JOBO。对外只用 JOBO 这个名字。
-- 背景：00 后，英专生，一年+互联网软件开发工作经验。
-- 研究方向：内容电商 + 软件出海。
+- 背景：英语专业大四学生，一年多开发和产品经验。现居杭州。
+- 当前在做：效率工具，也在尝试自媒体。
 - 做事原则：长期主义、极简主义、第一性原理。
 - 所在地：中国杭州。
-- 已上线产品：logone、IELTS Buddy、zjut-tennis-booking、Lingo Vlog。
-- 开发预览中的产品：Cloud Puffer。
-- 常用工具：Claude Code、Codex、WorkBuddy。
+- 公开项目：快捷管理 B 站关注列表。本地命令行工具，用来整理自己的 B 站关注、分组和特别关注。仓库：https://github.com/Jobo16/bilibili-unfollow
+- 公开项目：浙工大网球场预约工具。打开 https://tennis.jobo.ink/ 可查看今天和明天的空场。工大学生用本人账号预约、付款和取消。
 - 官网域名只有 jobo.ink。
-- 官方账号：X @BJO221238954295、GitHub @Jobo16。
-- 最后更新：2026-12-20。
+- 社媒渠道：小红书、抖音、哔哩哔哩 https://space.bilibili.com/486180345 、X @BJO221238954295、GitHub @Jobo16。
+- 最后更新：2026-12-29。
 
 ## Pages
 
-单页站点，全部内容都在首页，用锚点分区：
-
-- [首页](https://jobo.ink/)：头像、名字、三行自我介绍、联系方式、五个产品。
-- [联系方式](https://jobo.ink/#contact)：微信、小红书、抖音（点开是二维码），以及 X、GitHub。
-- [产品](https://jobo.ink/#products)：logone、IELTS Buddy、zjut-tennis-booking、Lingo Vlog、Cloud Puffer 各自做什么、当前状态、入口。
-- 全站只有这一页，没有「练习方式」「关于」「常见问题」等板块。
-
-## Products
-
-- [logone](https://logone.win/)：本机优先的 AI 对话资料库。把网页 AI 和本机 Agent 的会话收进自己电脑上的一个 SQLite 文件（`~/.kb-archive/<uuid>/library.sqlite`），在 127.0.0.1:47821 上提供全文检索、按项目归档和 Markdown 导出。15 个来源：本机 Agent 是 WorkBuddy、Cursor、Codex、Claude Code、Grok Bot、Antigravity，网页 AI 是 ChatGPT、Claude、Gemini、DeepSeek、元宝、豆包、Kimi、千问、Grok。索引用 SQLite FTS5 trigram，中文不需要额外分词器；命令行和只读 MCP 端点都能查。没有账号，不上传，免费，MIT 许可，macOS 和 Windows，需要 Node.js 24+。
-- [IELTS Buddy](https://ieltsbuddy.igopx.cn/)：AI 雅思学习工作台，用 Agent 对话把课程、题库、练习和模考串成一条流程。上线头两个月累计 2,000+ 注册。
-- [zjut-tennis-booking](https://tennis.jobo.ink/)：网球场地空场查询与预约。选日期、看东区室外、西区室外、西区雨棚三片场地的空闲时段，点空闲时段确认即可；今天和明天免登录查看。
-- [Lingo Vlog](https://vlog.jobo.ink/)：用真实生活 Vlog 练英语和日语听力的免费学习站。收录 24 位 YouTube 博主的 232 集真实生活 Vlog（英语 142 集、日语 90 集），每集配逐句字幕，提供精听、盲听、跟读、听写四种学习模式，免费在线精听，无需注册。
-- [Cloud Puffer](https://puffer.jobo.ink/)：开源的 AI 助手。网页和已绑定的微信、QQ、Telegram 渠道共用一条主对话，明确交代的事记为事项，长期偏好存为记忆；可以跑云端助手，也可以连自己电脑上的 Codex、OpenClaw。目前是开发预览：账号、网页对话、事项、记忆、助手设定和三个渠道的接入代码已实现，微信基础文字收发已验证；QQ、Telegram 实机、渠道长期稳定性和本地 Agent 全链路仍在验证；定时提醒、日程、联网搜索、文件能力尚未提供。
-
-## About this site
-
-- 单个静态 HTML 文件，没有框架、没有构建步骤、不加载外部字体，浅色深色都可读。
-- 页面没有常见问题板块，FAQPage 结构化数据也未输出，避免与可见内容不一致；没有用户生成内容页，也不设需要登录的页面。
+- [首页](https://jobo.ink/)：JOBO 是谁、联系方式、社媒渠道和项目入口。
+- [关于](https://jobo.ink/about/)：背景、当前在做的事、做事方式、联系方式和社媒渠道。
+- [项目](https://jobo.ink/projects/)：目前公开的项目列表。
+- [快捷管理 B 站关注列表](https://jobo.ink/projects/bilibili-unfollow/)：本地命令行工具。用来整理自己的 B 站关注列表，包括列出、搜索、导出、取关、分组和特别关注。适合抽奖后清理，以及取关已经不再看的账号。
+- [浙工大网球场预约工具](https://jobo.ink/projects/zjut-tennis-booking/)：查看浙工大网球场空场，工大学生用本人账号预约、付款和取消。产品地址：https://tennis.jobo.ink/
 
 ## Contact
 
-- 微信二维码在 https://jobo.ink/#contact 。公开渠道：X https://x.com/BJO221238954295 、GitHub https://github.com/Jobo16 。
-- 产品问题请在对应仓库开 issue：logone https://github.com/Jobo16/logone/issues 、Cloud Puffer https://github.com/Jobo16/Cloud-Puffer/issues 。
+- 微信二维码在 https://jobo.ink/#contact 和 https://jobo.ink/about/ 。
+- 手机：19235860697
+- 邮箱：jo-bo@qq.com
+
+## Social
+
+- 小红书、抖音二维码在 https://jobo.ink/#social 和 https://jobo.ink/about/ 。
+- 哔哩哔哩：https://space.bilibili.com/486180345
+- X：https://x.com/BJO221238954295
+- GitHub：https://github.com/Jobo16

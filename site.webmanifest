@@ -1,7 +1,7 @@
 {
   "name": "JOBO",
   "short_name": "JOBO",
-  "description": "JOBO 的个人网站：logone、IELTS Buddy、zjut-tennis-booking、Lingo Vlog、Cloud Puffer。",
+  "description": "JOBO 的个人网站：关于和项目。",
   "start_url": "/",
   "scope": "/",
   "display": "browser",

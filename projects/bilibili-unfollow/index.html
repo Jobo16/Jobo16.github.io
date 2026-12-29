@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-title-zh="快捷管理 B 站关注列表｜JOBO" data-title-en="Manage Bilibili follows | JOBO">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>快捷管理 B 站关注列表｜JOBO</title>
+<meta content="JOBO 做的本地工具，用来整理自己的 B 站关注列表：列出、搜索、导出、取关，并管理分组和特别关注。适合抽奖后清理，以及取关已经不再看的账号。" name="description"/>
+<meta content="快捷管理 B 站关注列表｜JOBO" property="og:title"/>
+<meta content="JOBO 做的本地工具，用来整理自己的 B 站关注列表：列出、搜索、导出、取关，并管理分组和特别关注。适合抽奖后清理，以及取关已经不再看的账号。" property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="JOBO" property="og:site_name"/>
+<meta content="zh_CN" property="og:locale"/>
+<meta content="https://jobo.ink/projects/bilibili-unfollow/" property="og:url"/>
+<meta content="https://jobo.ink/og-image.png?v=20261220" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="快捷管理 B 站关注列表｜JOBO" name="twitter:title"/>
+<meta content="JOBO 做的本地工具，用来整理自己的 B 站关注列表：列出、搜索、导出、取关，并管理分组和特别关注。适合抽奖后清理，以及取关已经不再看的账号。" name="twitter:description"/>
+<meta content="https://jobo.ink/og-image.png?v=20261220" name="twitter:image"/>
+<meta content="JOBO" name="author"/>
+<link href="https://jobo.ink/projects/bilibili-unfollow/" rel="canonical"/>
+<link href="/favicon-32.png?v=20261220" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/favicon-16.png?v=20261220" rel="icon" sizes="16x16" type="image/png"/>
+<link href="/apple-touch-icon.png?v=20261220" rel="apple-touch-icon" sizes="180x180"/>
+<link href="/site.webmanifest" rel="manifest"/>
+<link href="/site.css?v=20261229k" rel="stylesheet"/>
+<meta content="light dark" name="color-scheme"/>
+<meta content="index,follow,max-image-preview:large" name="robots"/>
+<meta content="#ffffff" media="(prefers-color-scheme: light)" name="theme-color"/>
+<meta content="#0a0a0a" media="(prefers-color-scheme: dark)" name="theme-color"/>
+<script>
+(function(){try{var s=localStorage.getItem('jobo-theme');var d=s?s==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;if(d)document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://jobo.ink/projects/bilibili-unfollow/#webpage",
+      "url": "https://jobo.ink/projects/bilibili-unfollow/",
+      "name": "快捷管理 B 站关注列表｜JOBO",
+      "description": "JOBO 做的本地工具，用来整理自己的 B 站关注列表：列出、搜索、导出、取关，并管理分组和特别关注。",
+      "isPartOf": { "@id": "https://jobo.ink/#website" },
+      "about": { "@id": "https://jobo.ink/projects/bilibili-unfollow/#software" },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://jobo.ink/projects/bilibili-unfollow/follow-page.webp",
+        "width": 1600,
+        "height": 885
+      },
+      "inLanguage": "zh-CN",
+      "dateModified": "2026-12-29"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://jobo.ink/projects/bilibili-unfollow/#software",
+      "name": "快捷管理 B 站关注列表",
+      "alternateName": ["bili-follow", "bilibili-unfollow"],
+      "url": "https://jobo.ink/projects/bilibili-unfollow/",
+      "image": "https://jobo.ink/projects/bilibili-unfollow/follow-page.webp",
+      "description": "本地命令行工具，用来管理当前登录账号自己的 B 站关注、分组和特别关注。",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "macOS, Windows, Linux",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CNY" },
+      "author": { "@id": "https://jobo.ink/#person" },
+      "codeRepository": "https://github.com/Jobo16/bilibili-unfollow",
+      "installUrl": "https://github.com/Jobo16/bilibili-unfollow"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://jobo.ink/#person",
+      "name": "JOBO",
+      "url": "https://jobo.ink/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="controls">
+  <button aria-label="切换深浅色" id="theme-toggle" type="button">
+    <svg class="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+    <svg class="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M6.3 17.7l-1.4 1.4M19.1 4.9l-1.4 1.4"/></svg>
+  </button>
+  <button aria-label="切换语言" id="lang-toggle" type="button">EN</button>
+</div>
+<main class="wrap">
+  <nav class="nav" aria-label="站点">
+    <a href="/" data-en="Home" data-zh="首页">首页</a>
+    <a href="/about/" data-en="About" data-zh="关于">关于</a>
+    <a href="/projects/" aria-current="page" data-en="Projects" data-zh="项目">项目</a>
+  </nav>
+  <p class="meta"><a href="/projects/" data-en="Projects" data-zh="项目">项目</a> · JOBO</p>
+  <h1 class="page-title" data-en="Manage Bilibili follows" data-zh="快捷管理 B 站关注列表">快捷管理 B 站关注列表</h1>
+  <p class="define" data-en="This is a local command-line tool by JOBO for cleaning up the Bilibili follow list on your own account. It can list, search, and export follows, then unfollow, group, or mark special follows. The command is bili-follow. The source is on GitHub as bilibili-unfollow." data-zh="这是 JOBO 做的本地命令行工具，用来整理你自己账号里的 B 站关注。它可以列出、搜索、导出关注，也可以取关、分组，并管理特别关注。命令名是 bili-follow，源码在 GitHub 的 bilibili-unfollow 仓库。">这是 JOBO 做的本地命令行工具，用来整理你自己账号里的 B 站关注。它可以列出、搜索、导出关注，也可以取关、分组，并管理特别关注。命令名是 bili-follow，源码在 GitHub 的 bilibili-unfollow 仓库。</p>
+
+  <div class="prose">
+    <h2 data-en="How people clean follow lists today" data-zh="现在大家怎么整理关注">现在大家怎么整理关注</h2>
+    <p data-en="The official Bilibili follow page is enough when the list is short. You open your space, page through the cards, and tap Unfollow one by one. Search on that page helps if you already know the name." data-zh="关注不多时，B 站自己的关注页就够用。打开个人空间，一页页翻卡片，再一个个点已关注。如果已经记得名字，页内搜索也能找到人。">关注不多时，B 站自己的关注页就够用。打开个人空间，一页页翻卡片，再一个个点已关注。如果已经记得名字，页内搜索也能找到人。</p>
+    <p data-en="When the list grows, people usually turn to three other kinds of tools. Browser scripts and Selenium programs click through the follow page and unfollow in bulk. Giveaway managers track lottery follows and later suggest who to remove. Other cleaners export the list, let you review it, then unfollow in batches. These tools solve a real chore. Many of them still start from clicking the website, or from pasting cookies into a script." data-zh="列表一长，常见做法还有三类。浏览器脚本和 Selenium 程序会在关注页上连续点击，批量取关。抽奖管理工具会记下为了抽奖而关注的人，开奖后再提示清理。还有一些清理工具先导出名单，给人审完再批量取关。这些工具都在解决真实的麻烦。其中不少仍然从点网页开始，或者要把 Cookie 贴进脚本。">列表一长，常见做法还有三类。浏览器脚本和 Selenium 程序会在关注页上连续点击，批量取关。抽奖管理工具会记下为了抽奖而关注的人，开奖后再提示清理。还有一些清理工具先导出名单，给人审完再批量取关。这些工具都在解决真实的麻烦。其中不少仍然从点网页开始，或者要把 Cookie 贴进脚本。</p>
+
+    <h2 data-en="The problem" data-zh="问题是什么">问题是什么</h2>
+    <p data-en="A follow list grows for ordinary reasons. People follow a batch of creators for a giveaway, then stop watching after the draw. Others stay on the list long after you no longer watch them. Some accounts have already been deleted. The official page shows a few cards at a time, so it is hard to see the whole list, back it up, or decide in one pass who should stay." data-zh="关注列表变长，往往不是因为一直在认真追更。抽奖时可能先关注一批 UP，开奖后就不再看。也有人早就不再看了，却还留在名单里。有的账号已经注销。官方页面一次只露出几张卡片，很难一次看清整份名单，也很难先备份、再决定留下谁。">关注列表变长，往往不是因为一直在认真追更。抽奖时可能先关注一批 UP，开奖后就不再看。也有人早就不再看了，却还留在名单里。有的账号已经注销。官方页面一次只露出几张卡片，很难一次看清整份名单，也很难先备份、再决定留下谁。</p>
+    <figure>
+      <img src="/projects/bilibili-unfollow/follow-page.webp" width="1600" height="885" alt="B 站网页上的全部关注列表，一次只显示一部分卡片" data-alt-zh="B 站网页上的全部关注列表，一次只显示一部分卡片" data-alt-en="The Bilibili follow page, showing only part of the list at a time"/>
+      <figcaption data-en="The official follow page. Cleaning a long list here means paging and tapping one account at a time." data-zh="官方关注页。名单很长时，只能一页页翻、一个个点。">官方关注页。名单很长时，只能一页页翻、一个个点。</figcaption>
+    </figure>
+
+    <h2 data-en="What this tool adds" data-zh="这个工具做了什么">这个工具做了什么</h2>
+    <p data-en="This tool pulls your own follow list onto your computer. You log in by scanning a QR code in the Bilibili app. The session stays in a local file. After that you can list, search, or export the follows, then unfollow, group, or mark special follows. Default output is JSON, so a person or an agent can read the same result. You still decide who to keep. The tool does not guess who was followed for a giveaway." data-zh="这个工具把你自己的关注列表拉到本地。用哔哩哔哩 App 扫码登录，会话留在本机文件里。之后可以列出、搜索、导出关注，再取关、分组，或设置特别关注。默认输出 JSON，人和 Agent 都能读同一份结果。留谁、取关谁，仍然由你决定。它不会猜测谁是为了抽奖才关注的。">这个工具把你自己的关注列表拉到本地。用哔哩哔哩 App 扫码登录，会话留在本机文件里。之后可以列出、搜索、导出关注，再取关、分组，或设置特别关注。默认输出 JSON，人和 Agent 都能读同一份结果。留谁、取关谁，仍然由你决定。它不会猜测谁是为了抽奖才关注的。</p>
+    <ul>
+      <li data-en="List every follow, or only mutual follows, special follows, deleted accounts, or one group." data-zh="列出全部关注，也可以只看互关、特别关注、已注销账号，或某一个分组。">列出全部关注，也可以只看互关、特别关注、已注销账号，或某一个分组。</li>
+      <li data-en="Search by name, and export a local snapshot before you change anything." data-zh="按名字搜索。改名单之前，可以先导出一份本地快照。">按名字搜索。改名单之前，可以先导出一份本地快照。</li>
+      <li data-en="Follow or unfollow one account, several accounts, or a file of IDs." data-zh="关注或取关一个账号、多个账号，或一份 ID 名单。">关注或取关一个账号、多个账号，或一份 ID 名单。</li>
+      <li data-en="Create, rename, delete, copy, and move follow groups." data-zh="创建、改名、删除、复制、移动关注分组。">创建、改名、删除、复制、移动关注分组。</li>
+      <li data-en="View, add, and remove special follows." data-zh="查看、添加、取消特别关注。">查看、添加、取消特别关注。</li>
+      <li data-en="Install an Agent Skill so Cursor, Claude, or Codex can run the same commands after you scan the QR code." data-zh="安装 Agent Skill 后，Cursor、Claude 或 Codex 可以在你扫码登录后调用同一套命令。">安装 Agent Skill 后，Cursor、Claude 或 Codex 可以在你扫码登录后调用同一套命令。</li>
+    </ul>
+    <figure>
+      <img src="/projects/bilibili-unfollow/cli-commands.webp" width="1400" height="1079" alt="终端里列出关注和分组，输出为 JSON" data-alt-zh="终端里列出关注和分组，输出为 JSON" data-alt-en="Terminal output listing follows and groups as JSON" loading="lazy"/>
+      <figcaption data-en="Command output is JSON by default. Add --text when you want to read it yourself." data-zh="命令默认输出 JSON。自己看的时候加上 --text。">命令默认输出 JSON。自己看的时候加上 --text。</figcaption>
+    </figure>
+
+    <h2 data-en="How to use it" data-zh="怎么用">怎么用</h2>
+    <p data-en="You need Python 3.10 or newer. Clone the repository, install it, then log in." data-zh="需要 Python 3.10 或更新版本。先克隆仓库并安装，再登录。">需要 Python 3.10 或更新版本。先克隆仓库并安装，再登录。</p>
+    <pre><code>git clone https://github.com/Jobo16/bilibili-unfollow.git
+cd bilibili-unfollow
+uv venv .venv
+uv pip install -e .
+.venv/bin/bili-follow auth login
+.venv/bin/bili-follow me</code></pre>
+    <p data-en="Scan the QR code with the Bilibili app. Then list the follows, save a snapshot, and search for a name." data-zh="用哔哩哔哩 App 扫码。然后列出关注、保存快照，并按名字搜索。">用哔哩哔哩 App 扫码。然后列出关注、保存快照，并按名字搜索。</p>
+    <pre><code>bili-follow --text follow list --all
+bili-follow follow snapshot
+bili-follow --text follow search "名字"
+bili-follow --text follow list --deleted</code></pre>
+    <p data-en="After you confirm the accounts, unfollow by user ID. Write actions take effect immediately. If you only want to tidy groups or special follows, use the group and special commands." data-zh="确认账号之后，再用用户 ID 取关。写操作会立刻生效。如果只是整理分组或特别关注，就用对应的 group 和 special 命令。">确认账号之后，再用用户 ID 取关。写操作会立刻生效。如果只是整理分组或特别关注，就用对应的 group 和 special 命令。</p>
+    <pre><code>bili-follow follow remove 123456
+bili-follow --text group list
+bili-follow group create "稍后整理"
+bili-follow --text special list</code></pre>
+    <p data-en="A practical order is: export first, review the list, then unfollow. For giveaway follows, search or scan the snapshot yourself. The full command list is in the GitHub repository." data-zh="比较稳妥的顺序是：先导出，再核对名单，最后取关。抽奖关注需要你自己在快照或搜索结果里确认。完整命令见 GitHub 仓库。">比较稳妥的顺序是：先导出，再核对名单，最后取关。抽奖关注需要你自己在快照或搜索结果里确认。完整命令见 GitHub 仓库。</p>
+
+    <h2 data-en="Possible problems" data-zh="可能遇到的问题">可能遇到的问题</h2>
+    <ul>
+      <li data-en="This is an unofficial local tool. It uses the logged-in web APIs. It is not affiliated with Bilibili." data-zh="这是非官方的本地工具，走网页端已登录接口，和哔哩哔哩官方没有关联。">这是非官方的本地工具，走网页端已登录接口，和哔哩哔哩官方没有关联。</li>
+      <li data-en="Unfollow and group changes take effect immediately. Re-following is a separate action." data-zh="取关和改分组会立刻生效。重新关注是另一次操作。">取关和改分组会立刻生效。重新关注是另一次操作。</li>
+      <li data-en="If Bilibili returns a risk-control error, the tool stops. Wait and try later. Do not keep retrying." data-zh="如果 B 站返回风控错误，工具会停下来。请稍后再试，不要连续重试。">如果 B 站返回风控错误，工具会停下来。请稍后再试，不要连续重试。</li>
+      <li data-en="Log in with the QR code. Do not paste cookies into a chat or a script." data-zh="用扫码登录。不要把 Cookie 贴进对话或脚本。">用扫码登录。不要把 Cookie 贴进对话或脚本。</li>
+      <li data-en="The session file stays on your computer. Treat that file as a login credential." data-zh="会话文件留在你自己的电脑上。请把它当成登录凭证保管。">会话文件留在你自己的电脑上。请把它当成登录凭证保管。</li>
+      <li data-en="Bilibili can change the website or the APIs. If a command stops working, check the GitHub repository for an update." data-zh="B 站可能改网页或接口。如果某条命令失效，先看 GitHub 仓库有没有更新。">B 站可能改网页或接口。如果某条命令失效，先看 GitHub 仓库有没有更新。</li>
+    </ul>
+  </div>
+  <p class="links">
+    <a href="https://github.com/Jobo16/bilibili-unfollow" rel="noopener noreferrer" target="_blank" data-en="Open GitHub" data-zh="打开 GitHub">打开 GitHub</a>
+  </p>
+  <footer>
+    <span class="year">&copy; 2026 JOBO</span>
+  </footer>
+</main>
+<script src="/site.js?v=20261229b"></script>
+</body>
+</html>
